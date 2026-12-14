@@ -69,18 +69,13 @@
         };
 
         lower_layer {
-            // ------------------------------------------------------------------------------------------------------------
-            // | `     |  F1 |  F2 |  F3  |  F4  |  F5  |                   |  F6  |  F7   |  F8   |  F9  |  F10  |  F11  |
-            // |       |  !  | HOME|   ^  |  END |  %   |                   | VOL^ |  PGUP |  INS  |  ^   |  PSCR |   -   |
-            // |       |  #  |  <- |   v  | ->   |  $   |        |  |       | VOLv |    <- |   ^   |  ->  |   ~   |   _   |
-            // |       |  @  |  -  |  (   |  )   |  &   |        |  |       | MUTE |  PGDN |   v   |  :   |   *   |   |   |
-            //                     |  F11 |      |      |        |  |       |      |       |  F12  |
+            // ZXCV and HJKL both send Left, Down, Up, Right.
 
             bindings = <
 &trans  &trans    &trans       &trans         &trans      &trans                     &trans          &trans         &trans        &trans                &trans                 &trans
 &trans  &kp EXCL  &kp AT_SIGN  &kp HASH       &kp DOLLAR  &kp PRCNT                  &kp CARET       &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp MINUS
 &trans  &kp TAB   &kp GRAVE    &kp BACKSLASH  &kp EQUAL   &kp MINUS  &trans  &trans  &kp LEFT_ARROW  &kp DOWN       &kp UP        &kp RIGHT             &kp LEFT_BRACKET       &kp RIGHT_BRACKET
-&trans  &kp AT    &kp MINUS    &kp LBRC       &kp RBRC    &kp UNDER  &trans  &trans  &kp HOME        &kp PG_DN      &kp PAGE_UP   &kp END               &kp TILDE              &kp PIPE
+&trans  &kp LEFT  &kp DOWN     &kp UP         &kp RIGHT   &kp UNDER  &trans  &trans  &kp HOME        &kp PG_DN      &kp PAGE_UP   &kp END               &kp TILDE              &kp PIPE
                                &trans         &trans      &trans     &trans  &trans  &trans          &trans         &trans
             >;
 
